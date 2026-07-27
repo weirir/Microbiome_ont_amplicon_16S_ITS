@@ -1,0 +1,9 @@
+sample_id,group,amplicon,fastq,exclude
+Normal_16S_PF_barcode01,Normal,16S,/data/16S/barcode01.fastq,
+Normal_16S_PF_barcode02,Normal,16S,/data/16S/barcode02.fastq,
+Diseased_16S_PF_barcode09,Diseased,16S,/data/16S/barcode09.fastq,true
+Diseased_16S_PF_barcode11,Diseased,16S,/data/16S/barcode11.fastq,
+Normal_ITS_PF_barcode01,Normal,ITS,/data/ITS/barcode01.fastq,
+Normal_ITS_PF_barcode02,Normal,ITS,/data/ITS/barcode02.fastq,
+Diseased_ITS_PF_barcode09,Diseased,ITS,/data/ITS/barcode09.fastq,true
+Diseased_ITS_PF_barcode11,Diseased,ITS,/data/ITS/barcode11.fastq,

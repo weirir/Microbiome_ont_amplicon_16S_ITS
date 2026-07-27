@@ -1,0 +1,39 @@
+# R 시각화 스크립트 13개가 쓰는 패키지 모음.
+#
+# 원본 R 스크립트들은 실행 중에 install.packages()로 없는 패키지를 직접 설치하게
+# 되어 있는데, Nextflow의 격리된 work 디렉토리에서는 매 실행마다 다시 설치를 시도하고
+# CRAN 미러 접속에 실패하면 통째로 죽습니다. 그래서 필요한 패키지를 conda 환경으로
+# 미리 다 박아뒀습니다. (원본 스크립트의 install.packages 줄은 그대로 두었지만,
+# requireNamespace 검사를 통과하므로 실제로는 실행되지 않습니다.)
+name: r_viz
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.10
+  - r-base=4.3
+  # 01~05 공통
+  - r-ggplot2
+  - r-dplyr
+  - r-tidyr
+  - r-tibble
+  - r-forcats
+  - r-scales
+  - r-showtext
+  - r-ggtext
+  - r-patchwork
+  - r-gtools
+  # 02 rarefaction / 03 alpha / 04 beta
+  - r-vegan
+  - r-rstatix
+  - r-ggpubr
+  - r-philentropy
+  - r-tidyverse
+  # 02, cross-kingdom (xlsx 출력, 선택적으로 사용됨)
+  - r-openxlsx
+  # cross-kingdom 네트워크
+  - r-igraph
+  - r-ggraph
+  # 06 LEfSe
+  - bioconductor-phyloseq
+  - r-microbiomemarker
